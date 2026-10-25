@@ -23,16 +23,16 @@ Beta – A version available for public testing on Google Play.
 
 ### Lutenpack-Moonlight
 
-|  VersionName  | VersionCode | Status   |
-| -------- | -------: | ------ |
-| 0.0.5    | 6        | Lagacy |
-| 0.0.7    | 7        | Lagacy |
-| 0.0.8    | 8        | Lagacy |
-| 0.0.9    | 9        | Lagacy |
-| 0.1.0    | 10       | Lagacy |
-| 0.1.0.1  | 11       | Lagacy |
-| 0.1.0.2  | 12       | Lagacy |
-| 0.1.0.3  | 13       | Lagacy |
-| 0.3.3.7  | 25       | Lagacy |
-| 0.3.3.10 | 29       | LTS    |
-| 0.3.4.1  | 35       | Beta   |
+|  VersionName  | VersionCode | Status   | Plugin Version |
+| -------- | -------: | ------ | ----------- |
+| 0.0.5    | 6        | Lagacy | 0.0.14      |
+| 0.0.7    | 7        | Lagacy | 0.0.14      |
+| 0.0.8    | 8        | Lagacy | 0.0.14      |
+| 0.0.9    | 9        | Lagacy | 0.0.14      |
+| 0.1.0    | 10       | Lagacy | 0.0.14      |
+| 0.1.0.1  | 11       | Lagacy | 0.0.14      |
+| 0.1.0.2  | 12       | Lagacy | 0.0.14      |
+| 0.1.0.3  | 13       | Lagacy | 0.0.14      |
+| 0.3.3.7  | 25       | Lagacy | 0.1.15      |
+| 0.3.3.10 | 29       | LTS    | 1.1.16      |
+| 0.3.4.1  | 35       | Beta   | 0.0.6(New)  |
