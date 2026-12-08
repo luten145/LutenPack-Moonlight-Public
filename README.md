@@ -35,4 +35,4 @@ Beta – A version available for public testing on Google Play.
 | 0.1.0.3  | 13       | Lagacy | 0.0.14      |
 | 0.3.3.7  | 25       | Lagacy | 0.1.15      |
 | 0.3.3.10 | 29       | LTS    | 1.1.16      |
-| 0.3.4.1  | 35       | Beta   | 0.0.6(New)  |
+| 0.3.4.1  | 35       | Beta   | 1.1.16      |
